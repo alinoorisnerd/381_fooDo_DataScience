@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-chomp-night: #1d2130;
+  --color-chomp-panel: #2a2f40;
+  --color-chomp-slate: #2e3445;
+  --color-chomp-slate-light: #3b4152;
+  --color-chomp-orange: #e4572e;
+  --color-chomp-rust: #9b412e;
+  --color-chomp-teal: #2a9d8f;
+  --color-chomp-teal-dark: #26776f;
+  --color-chomp-gold: #f2a516;
+  --color-chomp-gold-dark: #a87a1c;
+  --color-chomp-plum: #4f4862;
+  --color-chomp-muted: #aab1c2;
+  --color-chomp-mist: #f2f3f7;
+}
